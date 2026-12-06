@@ -1,3 +1,0 @@
-algorithm,stage,design,parameter,n_prompts,auroc,threshold,threshold_source,fpr,tpr,specificity,precision,f1,balanced_accuracy,mean_m_score,mean_w_score
-PF,test,baseline,0.0,160,1.0,1.291047291209637,locked calibration baseline M,0.025,1.0,0.975,0.9756097560975611,0.9876543209876544,0.9875,-0.0032348976934239325,20.78915763228718
-PF,test,entropy_gate_300,3.0,160,0.99984375,1.258224465137891,locked calibration candidate M,0.025,1.0,0.975,0.9756097560975611,0.9876543209876544,0.9875,-0.002946310042196173,13.689150040518104

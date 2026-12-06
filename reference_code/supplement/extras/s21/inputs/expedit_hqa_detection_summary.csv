@@ -1,3 +1,0 @@
-algorithm,stage,design,parameter,n_prompts,auroc,threshold,threshold_source,fpr,tpr,specificity,precision,f1,balanced_accuracy,mean_m_score,mean_w_score
-ExpEdit,test,baseline,12.0,160,0.9995703125000001,415.79103597005206,locked calibration baseline M,0.1625,1.0,0.8375,0.8602150537634408,0.9248554913294798,0.91875,409.8800115267435,452.62970275878905
-ExpEdit,test,adaptive_mass_090,0.9,160,1.0,419.9308268229167,locked calibration candidate M,0.025,1.0,0.975,0.9756097560975611,0.9876543209876544,0.9875,411.05749947230015,502.2751071929932
