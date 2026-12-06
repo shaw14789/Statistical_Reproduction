@@ -1,6 +1,6 @@
 # Statistical reproduction materials 
 
-This working distribution accompanies the Neurocomputing manuscript identified by `MANUSCRIPT_BINDING.json`. Manuscript files are supplied separately. It contains saved numerical inputs, statistical analysis code, configuration records, and reference implementations. Source and generated answer text, token sequences, tokenizer assets, and model weights are not included. The manuscript is prepared for single-anonymized review; the numerical package retains the source distribution's removal of unnecessary local identifiers.
+This repository provides saved numerical inputs, statistical replay scripts, configuration records, and reference code for the accompanying manuscript. See COVERAGE.md for the scope of reproduction. Original input text, generated responses, token sequences, tokenizer files, and model weights are not redistributed.
 
 ## Quick start
 
