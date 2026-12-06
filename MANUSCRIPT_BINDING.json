@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "target_journal": "Neurocomputing",
+  "status": "LOCAL_WORKING_DRAFT_NOT_SUBMITTED",
+  "scope": "Editorial and format changes; scientific values, executable replay code and numerical inputs retained.",
+  "documents": [
+    {
+      "file": "Manuscript_Neurocomputing.docx",
+      "sha256": "5268eb6c23fbbaf30c2bd010deef9ce76ce840ae0c40986ac4232182a1763727",
+      "bytes": 797901
+    },
+    {
+      "file": "Manuscript_Neurocomputing.pdf",
+      "sha256": "80ae8e097d281161d572d06091eb871fd4a179b42b938f92f1befb707113bd54",
+      "bytes": 885324
+    },
+    {
+      "file": "MANUSCRIPT_REVIEW_EN.md",
+      "sha256": "5163c53b59ba15ac9fba6f03d1c37bb5f59dc3a8db0a463fa638c82ed000191d",
+      "bytes": 71610
+    },
+    {
+      "file": "Supplementary_Material.pdf",
+      "sha256": "bdc14b36630e04be4ff09a049f3735f8bfb464a1470273c0be96ce2863d6c241",
+      "bytes": 187017
+    }
+  ],
+  "access_status": "Not uploaded. Real repository access and final manuscript binding required before submission."
+}

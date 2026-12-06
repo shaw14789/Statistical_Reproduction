@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "python": "3.10.9",
+  "numpy": "1.23.5",
+  "models_loaded": false,
+  "source_text_reconstructed": false,
+  "scope": "Numeric statistical replay; narrower than the full internal server archive.",
+  "primary": {
+    "primary_results": 4,
+    "maximum_absolute_error": 0.0,
+    "scope": "Recomputed from saved prompt-level metrics; no source-text/tokenizer reconstruction or model rescoring."
+  },
+  "detection": {
+    "rows": 8,
+    "maximum_absolute_error": 1.1102230246251565e-16,
+    "prompt_score_reaggregation": true
+  },
+  "timing": {
+    "records": 240,
+    "independent_prompts": 20,
+    "maximum_absolute_error": 3.3306690738754696e-14,
+    "scope": "Statistics from existing durations and token counts. Sequence-equivalence/GPU-monitoring assertions are historical, not rerun by this package."
+  },
+  "other": {
+    "pairing_prompt_count": 160,
+    "noop_archive_algorithms_recounted": 3,
+    "S28a_arithmetic_replay": true
+  },
+  "source_unchanged": true,
+  "date": "2026-11-26",
+  "validation_note": "An actual numerical replay in the recorded local environment, without installing a fresh environment or rerunning models. Final ZIP extraction acceptance is provided in the companion receipt."
+}

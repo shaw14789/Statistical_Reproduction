@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/rochanaph/fact-eval-wllm",
+  "branch": "master",
+  "commit": "faf94610eedd1e208500c32e829ba6201f671b41",
+  "HQA2": {
+    "path": "dataset/hqa2/hqa2_processed_4.json",
+    "records": 200,
+    "source_sha256": "ec6b138be49157184bf13b8001a21bb1a224b6ed9a70c4c875f3a52981abdafa",
+    "match": "all 200 questions and reference texts, order, and original bytes match the archived source"
+  },
+  "HQA": {
+    "match": "source-file hash matches the archived source manifest after CRLF-to-LF conversion; all 160 selection indices replay exactly",
+    "limitation": "the current reproduction ZIP does not include the 160 original texts; no direct comparison of such archived texts is claimed"
+  },
+  "rights_boundary": "The repository root carries Apache-2.0. No separate license for all upstream HealthQA medical text was identified; source identity is not a blanket redistribution authorization."
+}

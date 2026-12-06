@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-06",
+  "target_journal": "Neurocomputing",
+  "source_distribution": "ESWA_Anonymous_Statistical_Reproduction_20261126",
+  "source_package_sha256": "48a46977ffea5800840ec3985a1de187e17237d81c16018677a674f48b09e098",
+  "changes": [
+    "README explains journal and access status",
+    "Manuscript binding updated after Word QA",
+    "Corrected a redacted repository URL from existing verified source documentation",
+    "Manifest regenerated for this copy"
+  ],
+  "source_distribution_not_modified": true,
+  "preserved_files": 130,
+  "code_and_numeric_inputs_changed": false,
+  "historical_provenance_scope": "PROVENANCE.json and VALIDATION.json retain the earlier distribution history, not this local acceptance.",
+  "repository_status": "NOT_UPLOADED",
+  "license_status": "No new blanket license assigned; third-party terms and notices retained."
+}
