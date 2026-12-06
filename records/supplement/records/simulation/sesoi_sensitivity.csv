@@ -1,0 +1,16 @@
+setting,metric,contrast,minimum_supported_margin,equivalent_margin_0.0025,equivalent_margin_0.005,equivalent_margin_0.0075,equivalent_margin_0.01,equivalent_margin_0.02,equivalent_margin_0.025,equivalent_margin_0.05,equivalent_margin_0.1,equivalent_margin_0.25,equivalent_margin_0.5
+"Meditron-HQA2, KGW locked operating point",Delta J,W vs standard U,0.006296752523936353,False,False,True,True,True,,,,,
+"Meditron-HQA2, SWEET locked operating point",Delta J,W vs standard U,0.0068809446507724125,False,False,True,True,True,,,,,
+"Meditron-HQA2, DiPmark locked operating point",Delta J,W vs standard U,0.004668577291237974,False,True,True,True,True,,,,,
+"Meditron-HQA2, ExpEdit locked operating point",Delta J,W vs standard U,0.01570962834813962,False,False,False,False,True,,,,,
+"Meditron-HQA2, ExpEdit top-k 12",Delta J,W vs mechanism-matched U,0.004023544121910322,False,True,True,True,True,,,,,
+"Meditron-HQA2, ExpEdit full vocabulary",Delta J,W vs mechanism-matched U,0.0031599394329799475,False,True,True,True,True,,,,,
+"Qwen-Alpaca, ExpEdit full vocabulary",Delta J,W vs mechanism-matched U,0.0036809636741195,False,True,True,True,True,,,,,
+"Meditron-HQA2, PF",Delta J,W vs mechanism-matched U,0.0071959254057972245,False,False,True,True,True,,,,,
+"Meditron-HQA2, ExpEdit top-k 12",ROUGE-L,W vs mechanism-matched U,0.004065063218127683,False,True,True,True,True,,,,,
+"Meditron-HQA2, ExpEdit top-k 12",NLL,W vs mechanism-matched U,0.036752278134226796,,,,False,,False,True,True,True,True
+"Meditron-HQA2, ExpEdit full vocabulary",ROUGE-L,W vs mechanism-matched U,0.006080852723562039,False,False,True,True,True,,,,,
+"Meditron-HQA2, ExpEdit full vocabulary",NLL,W vs mechanism-matched U,0.25215217600762846,,,,False,,False,False,False,False,True
+"Qwen-Alpaca, ExpEdit full vocabulary",NLL,W vs mechanism-matched U,0.03698439748883246,,,,False,,False,True,True,True,True
+"Meditron-HQA2, PF",ROUGE-L,W vs mechanism-matched U,0.004183168721123307,False,True,True,True,True,,,,,
+"Meditron-HQA2, PF",NLL,W vs mechanism-matched U,0.033949455553665756,,,,False,,False,True,True,True,True
