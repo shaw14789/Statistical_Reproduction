@@ -1,0 +1,36 @@
+{
+  "scope": "exploratory prompt-level M-U Delta J summaries; each prompt contrast uses three generation replicates per condition; no new confidence interval or significance test",
+  "definitions": {
+    "mean_absolute": "mean_p(abs(d_p))",
+    "smaller_count": "count(abs(d_new,p)<abs(d_old,p)), strict inequality without tolerance",
+    "primary": "abs(mean_p(d_old,p))-abs(mean_p(d_new,p)); unchanged primary estimand"
+  },
+  "results": {
+    "ExpEdit/HQA": {
+      "n": 160,
+      "mean_absolute_old": "0.02102753124791077668375",
+      "mean_absolute_new": "0.0170331397861981943338125",
+      "absolute_smaller_count": 103,
+      "absolute_equal_count": 0,
+      "absolute_greater_count": 57,
+      "signed_mean_old": "0.0178381698867308066925",
+      "signed_mean_new": "0.0131163346455317546449375",
+      "primary_recovery": "0.0047218352411990520475625"
+    },
+    "ExpEdit/C4": {
+      "n": 159,
+      "mean_absolute_old": "0.022315562212975126948364779874213836477987421383648",
+      "mean_absolute_new": "0.019047877291614925837610062893081761006289308176101",
+      "absolute_smaller_count": 102,
+      "absolute_equal_count": 0,
+      "absolute_greater_count": 57,
+      "signed_mean_old": "0.018681675084845991370503144654088050314465408805031",
+      "signed_mean_new": "0.013752994734006607706792452830188679245283018867925",
+      "primary_recovery": "0.004928680350839383663710691823899371069182389937106"
+    }
+  },
+  "excluded_C4_sample_ids": [
+    145
+  ],
+  "input_pairs_sha256": "ebbb9b94f092c57ef15b5df747a4b5903df15e93619075138cde704be238afd5"
+}

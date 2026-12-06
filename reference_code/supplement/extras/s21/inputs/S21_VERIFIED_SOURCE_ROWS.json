@@ -1,0 +1,135 @@
+{
+  "rows": [
+    {
+      "setting": "ExpEdit/HQA",
+      "version": "original",
+      "threshold": 415.79103597005206,
+      "auroc": 0.9995703125000001,
+      "fpr": 0.1625,
+      "tpr": 1.0,
+      "fp": 26,
+      "n_m": 160,
+      "tp": 160,
+      "n_w": 160,
+      "design": "baseline",
+      "parameter": 12.0
+    },
+    {
+      "setting": "ExpEdit/HQA",
+      "version": "new",
+      "threshold": 419.9308268229167,
+      "auroc": 1.0,
+      "fpr": 0.025,
+      "tpr": 1.0,
+      "fp": 4,
+      "n_m": 160,
+      "tp": 160,
+      "n_w": 160,
+      "design": "adaptive_mass_090",
+      "parameter": 0.9
+    },
+    {
+      "setting": "PF/HQA",
+      "version": "original",
+      "threshold": 1.218402011677286,
+      "auroc": 0.8999609375000001,
+      "fpr": 0.125,
+      "tpr": 0.83125,
+      "fp": 20,
+      "n_m": 160,
+      "tp": 133,
+      "n_w": 160,
+      "design": "baseline",
+      "parameter": 0.0
+    },
+    {
+      "setting": "PF/HQA",
+      "version": "new",
+      "threshold": 0.9874860915489466,
+      "auroc": 0.971484375,
+      "fpr": 0.0625,
+      "tpr": 0.9125,
+      "fp": 10,
+      "n_m": 160,
+      "tp": 146,
+      "n_w": 160,
+      "design": "entropy_gate_150",
+      "parameter": 1.5
+    },
+    {
+      "setting": "ExpEdit/C4",
+      "version": "original",
+      "threshold": 535.4882609049479,
+      "auroc": 0.8279735769945809,
+      "fpr": 0.0880503144654088,
+      "tpr": 0.7547169811320755,
+      "fp": 14,
+      "n_m": 159,
+      "tp": 120,
+      "n_w": 159,
+      "design": "baseline",
+      "parameter": 12
+    },
+    {
+      "setting": "ExpEdit/C4",
+      "version": "new",
+      "threshold": 536.6879679361979,
+      "auroc": 0.8751171875,
+      "fpr": 0.08125,
+      "tpr": 0.825,
+      "fp": 13,
+      "n_m": 160,
+      "tp": 132,
+      "n_w": 160,
+      "design": "adaptive_mass_090",
+      "parameter": 0.9
+    },
+    {
+      "setting": "PF/C4",
+      "version": "original",
+      "threshold": 1.291047291209637,
+      "auroc": 1.0,
+      "fpr": 0.025,
+      "tpr": 1.0,
+      "fp": 4,
+      "n_m": 160,
+      "tp": 160,
+      "n_w": 160,
+      "design": "baseline",
+      "parameter": 0.0
+    },
+    {
+      "setting": "PF/C4",
+      "version": "new",
+      "threshold": 1.258224465137891,
+      "auroc": 0.99984375,
+      "fpr": 0.025,
+      "tpr": 1.0,
+      "fp": 4,
+      "n_m": 160,
+      "tp": 160,
+      "n_w": 160,
+      "design": "entropy_gate_300",
+      "parameter": 3.0
+    }
+  ],
+  "inputs": [
+    {
+      "source": "outputs/archive_export_local_check_20261123/verified_copy/archive/data/p8_external_analysis/ExpEdit/detection_summary.csv",
+      "sha256": "75c4b626502236d8d0814f0d9a195800c656e0e3d2d914bf87c57157aefb75ec"
+    },
+    {
+      "source": "outputs/archive_export_local_check_20261123/verified_copy/archive/data/p8_external_analysis/PF/detection_summary.csv",
+      "sha256": "ffd7a90a9372a95c554b4fd18640fd72b9a9186aa2c5c9497e3d1d9d8ab29ed2"
+    },
+    {
+      "source": "outputs/submission_review_copy_20261123/reproduction/expedit_c4/analysis/test/detection.json",
+      "sha256": "b4bdbf84ff7a3f47c702a5b6e36bce91a7e8193d52d943a5da86e2194e54c770"
+    },
+    {
+      "source": "outputs/archive_export_local_check_20261123/verified_copy/archive/data/p9_c4_transfer/test_analysis/detection_summary.csv",
+      "sha256": "4f1efb1ecf544d9349f398399dec8c474b26adf2be18a6d2fc96c3637d463871"
+    }
+  ],
+  "scope": "consolidation of saved detection outputs; no new model scoring, calibration, intervals or tests; rates checked against integer count fractions"
+}
