@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-26",
+  "scope": "Documents delivered separately. This distribution is a derived numeric statistical replay package, not a byte-identical copy of the full server archive.",
+  "documents": [
+    {
+      "file": "Manuscript_Anonymous.md",
+      "sha256": "eab845f7c4a717a398c76df7e9fad8d039026cb96ab8fd441cca6b5b66db8850",
+      "bytes": 69263
+    },
+    {
+      "file": "Manuscript_Anonymous.tex",
+      "sha256": "ddcc506bf6415fcb344e2900a336607d4e3a2f00a5448117aacff7e14d4da890",
+      "bytes": 75667
+    },
+    {
+      "file": "Manuscript_Anonymous.pdf",
+      "sha256": "965474b9df59b09640a360dac70e2be3f16f162a17823bfb17eb4475975e09c5",
+      "bytes": 1480316
+    },
+    {
+      "file": "Supplementary_Material.pdf",
+      "sha256": "3664b8702b904b449e85ca34998f84ccfe1fc682751c230e09cc4c13012f09ea",
+      "bytes": 205335
+    },
+    {
+      "file": "Manuscript_Anonymous.docx",
+      "sha256": "e169f7acc1740c816daa3a5653da9c7acafcc80ca01a50a9a9c2949d1a47f7d3",
+      "bytes": 796737
+    }
+  ],
+  "scientific_evidence": "Original server acceptance is historical evidence; this derived distribution has its own separate runtime acceptance."
+}

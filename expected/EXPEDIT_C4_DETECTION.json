@@ -1,0 +1,28 @@
+{
+  "old": {
+    "valid_prompts_per_class": 159,
+    "threshold": 535.4882609049479,
+    "auroc": 0.8279735769945809,
+    "fpr": 0.0880503144654088,
+    "tpr": 0.7547169811320755,
+    "f1": 0.8191126279863481,
+    "false_positives": 14,
+    "true_positives": 120,
+    "false_negatives": 39,
+    "status": "ok",
+    "planned_prompts_per_class": 160
+  },
+  "new": {
+    "valid_prompts_per_class": 160,
+    "threshold": 536.6879679361979,
+    "auroc": 0.8751171875,
+    "fpr": 0.08125,
+    "tpr": 0.825,
+    "f1": 0.8655737704918033,
+    "false_positives": 13,
+    "true_positives": 132,
+    "false_negatives": 28,
+    "status": "ok",
+    "planned_prompts_per_class": 160
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "scope": "Anonymized saved summary/lock copies; numerical entries preserved",
+  "files": [
+    {
+      "component_file": "inputs/expedit_hqa_detection_summary.csv",
+      "sha256": "75c4b626502236d8d0814f0d9a195800c656e0e3d2d914bf87c57157aefb75ec"
+    },
+    {
+      "component_file": "inputs/pf_hqa_detection_summary.csv",
+      "sha256": "ffd7a90a9372a95c554b4fd18640fd72b9a9186aa2c5c9497e3d1d9d8ab29ed2"
+    },
+    {
+      "component_file": "inputs/pf_c4_detection_summary.csv",
+      "sha256": "4f1efb1ecf544d9349f398399dec8c474b26adf2be18a6d2fc96c3637d463871"
+    },
+    {
+      "component_file": "inputs/expedit_c4_detection.json",
+      "sha256": "4571b78a1c1351d3d923387fdad976b59e9490ba4d79e5842a13020c7a4fc1b5"
+    },
+    {
+      "component_file": "inputs/expedit_hqa_lock.json",
+      "sha256": "32664e7311e57451874110d00db5b392597bdd335a15bdf0569d8bf36c3574d0"
+    },
+    {
+      "component_file": "inputs/pf_hqa_lock.json",
+      "sha256": "667ed74b5119ee124fce3e23879b097e78f2be6b61c75c4fd2fc59212615deed"
+    },
+    {
+      "component_file": "inputs/pf_c4_lock.json",
+      "sha256": "672e44fd29799a3ed60305399889fd784933692e5fde97e6a6401956654a04db"
+    },
+    {
+      "component_file": "inputs/expedit_c4_calibration_thresholds.json",
+      "sha256": "00e63720220b404d99b89586b89760be1e186cbc17008b9958b046a758fef570"
+    },
+    {
+      "component_file": "inputs/S21_VERIFIED_SOURCE_ROWS.json",
+      "sha256": "2b1fcd51b6db3c14951648d77d8974382434a9bc930bff03cc619452610ff67b"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "model": "assets/Llama-2-7b-hf",
+  "gpu_index": 0,
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "batch_size": 1,
+  "temperature": 1,
+  "outer_vocab": 32000,
+  "extra_top_k": null,
+  "extra_top_p": null,
+  "repetition_penalty": 1,
+  "key": 42,
+  "period": 256,
+  "old_top_k": 12,
+  "tau": 0.9,
+  "min_k": 1,
+  "max_k": 0,
+  "max_new_tokens": 256,
+  "bootstrap_samples": 20000,
+  "bootstrap_seed": 42,
+  "sample_size": 20,
+  "repeats": [
+    0,
+    1,
+    2
+  ],
+  "rounds": [
+    0,
+    1
+  ],
+  "planned_records": 240,
+  "warmup_full_calls_per_version": 2,
+  "equivalence_full_calls_per_version": {
+    "reference": 1,
+    "optimized_untimed": 1
+  },
+  "no_paper_modifications": true,
+  "hardware_note": "NVIDIA RTX 4090; device UUID and historical source root omitted from review copy."
+}

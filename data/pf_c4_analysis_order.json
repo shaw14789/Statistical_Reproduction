@@ -1,0 +1,322 @@
+{
+  "endpoint_order": [
+    {
+      "design": "baseline",
+      "endpoint": "delta_j",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "delta_j",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "delta_j",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "rouge_l_f1",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "rouge_l_f1",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "rouge_l_f1",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "nll",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "nll",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "nll",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "repeated_token_fraction",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "repeated_token_fraction",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "repeated_token_fraction",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "repeated_token_4gram_fraction",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "repeated_token_4gram_fraction",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "repeated_token_4gram_fraction",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "mean_full_entropy",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "mean_full_entropy",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "mean_full_entropy",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "mean_effective_entropy",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "mean_effective_entropy",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "mean_effective_entropy",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "mean_support_size",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "mean_support_size",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "mean_support_size",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "mean_retained_mass",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "mean_retained_mass",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "mean_retained_mass",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "pf_active_fraction",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "pf_active_fraction",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "baseline",
+      "endpoint": "pf_active_fraction",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "delta_j",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "delta_j",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "delta_j",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "rouge_l_f1",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "rouge_l_f1",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "rouge_l_f1",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "nll",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "nll",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "nll",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "repeated_token_fraction",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "repeated_token_fraction",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "repeated_token_fraction",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "repeated_token_4gram_fraction",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "repeated_token_4gram_fraction",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "repeated_token_4gram_fraction",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "mean_full_entropy",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "mean_full_entropy",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "mean_full_entropy",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "mean_effective_entropy",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "mean_effective_entropy",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "mean_effective_entropy",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "mean_support_size",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "mean_support_size",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "mean_support_size",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "mean_retained_mass",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "mean_retained_mass",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "mean_retained_mass",
+      "contrast": "w_minus_m"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "pf_active_fraction",
+      "contrast": "w_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "pf_active_fraction",
+      "contrast": "m_minus_u"
+    },
+    {
+      "design": "entropy_gate_300",
+      "endpoint": "pf_active_fraction",
+      "contrast": "w_minus_m"
+    }
+  ],
+  "target_reductions": [
+    {
+      "algorithm": "PF",
+      "stage": "test",
+      "design": "entropy_gate_300",
+      "parameter": 3.0,
+      "target_endpoint": "nll",
+      "old_abs_mean": 0.6930799561242262,
+      "new_abs_mean": 0.31784730348736046,
+      "magnitude_reduction": 0.3752326526368658,
+      "ci90_lower": 0.34559104654006656,
+      "ci90_upper": 0.404751291529586,
+      "ci95_lower": 0.3398724197487657,
+      "ci95_upper": 0.4105625908464813
+    }
+  ],
+  "seed": 20261020,
+  "bootstrap_draws": 20000
+}

@@ -1,0 +1,296 @@
+{
+  "scope": "Table 1 core six-implementation audit",
+  "methodological_distinction": {
+    "core_mechanism_audit_detector_gate": "Checks whether the native detector remains operational when M replaces U. The original checklist records AUROC/FPR/TPR but has no numeric acceptance cutoff.",
+    "redesign_candidate_qualification": "A separate P8 calibration-only rule requires AUROC >= max(0.80, baseline-0.02) and TPR >= baseline-0.10 at 5% calibration-M FPR. It must not be substituted for the core audit."
+  },
+  "records": [
+    {
+      "algorithm": "KGW",
+      "implementation_family": "score_processing",
+      "control": "standard_u",
+      "core_audit": {
+        "execution_class": "archive_pair_record_recalculation",
+        "recalculated": {
+          "rows": 80,
+          "ok_pairs": 80,
+          "token_exact_pairs": 80,
+          "text_exact_pairs": 80,
+          "processor_exact_pairs": 80,
+          "total_processor_calls": 16000,
+          "dipmark_counterfactual_changed_pairs": 0
+        },
+        "archived": {
+          "rows": 80,
+          "ok_pairs": 80,
+          "token_exact_pairs": 80,
+          "text_exact_pairs": 80,
+          "processor_exact_pairs": 80,
+          "total_processor_calls": 16000,
+          "dipmark_counterfactual_changed_pairs": 0
+        },
+        "checks": {
+          "rows": true,
+          "ok_pairs": true,
+          "token_exact_pairs": true,
+          "text_exact_pairs": true,
+          "processor_exact_pairs": true,
+          "total_processor_calls": true,
+          "dipmark_counterfactual_changed_pairs": true
+        },
+        "pass": true
+      },
+      "detector_gate": {
+        "scope": "not rerun in this limited T1 audit",
+        "status": "NOT_EVALUATED_HERE",
+        "reason": "The requested mechanism-control audit branch is the no-op path for these implementations."
+      },
+      "overall_status": "PASS_ARCHIVED_PAIR_RECORD_RECALCULATION"
+    },
+    {
+      "algorithm": "SWEET",
+      "implementation_family": "score_processing",
+      "control": "standard_u",
+      "core_audit": {
+        "execution_class": "archive_pair_record_recalculation",
+        "recalculated": {
+          "rows": 80,
+          "ok_pairs": 80,
+          "token_exact_pairs": 80,
+          "text_exact_pairs": 80,
+          "processor_exact_pairs": 80,
+          "total_processor_calls": 16000,
+          "dipmark_counterfactual_changed_pairs": 0
+        },
+        "archived": {
+          "rows": 80,
+          "ok_pairs": 80,
+          "token_exact_pairs": 80,
+          "text_exact_pairs": 80,
+          "processor_exact_pairs": 80,
+          "total_processor_calls": 16000,
+          "dipmark_counterfactual_changed_pairs": 0
+        },
+        "checks": {
+          "rows": true,
+          "ok_pairs": true,
+          "token_exact_pairs": true,
+          "text_exact_pairs": true,
+          "processor_exact_pairs": true,
+          "total_processor_calls": true,
+          "dipmark_counterfactual_changed_pairs": true
+        },
+        "pass": true
+      },
+      "detector_gate": {
+        "scope": "not rerun in this limited T1 audit",
+        "status": "NOT_EVALUATED_HERE",
+        "reason": "The requested mechanism-control audit branch is the no-op path for these implementations."
+      },
+      "overall_status": "PASS_ARCHIVED_PAIR_RECORD_RECALCULATION"
+    },
+    {
+      "algorithm": "DiPmark",
+      "implementation_family": "score_processing",
+      "control": "standard_u",
+      "core_audit": {
+        "execution_class": "archive_pair_record_recalculation",
+        "recalculated": {
+          "rows": 80,
+          "ok_pairs": 80,
+          "token_exact_pairs": 80,
+          "text_exact_pairs": 80,
+          "processor_exact_pairs": 80,
+          "total_processor_calls": 16000,
+          "dipmark_counterfactual_changed_pairs": 80
+        },
+        "archived": {
+          "rows": 80,
+          "ok_pairs": 80,
+          "token_exact_pairs": 80,
+          "text_exact_pairs": 80,
+          "processor_exact_pairs": 80,
+          "total_processor_calls": 16000,
+          "dipmark_counterfactual_changed_pairs": 80
+        },
+        "checks": {
+          "rows": true,
+          "ok_pairs": true,
+          "token_exact_pairs": true,
+          "text_exact_pairs": true,
+          "processor_exact_pairs": true,
+          "total_processor_calls": true,
+          "dipmark_counterfactual_changed_pairs": true
+        },
+        "pass": true
+      },
+      "detector_gate": {
+        "scope": "not rerun in this limited T1 audit",
+        "status": "NOT_EVALUATED_HERE",
+        "reason": "The requested mechanism-control audit branch is the no-op path for these implementations."
+      },
+      "overall_status": "PASS_ARCHIVED_PAIR_RECORD_RECALCULATION"
+    },
+    {
+      "algorithm": "Unigram",
+      "implementation_family": "score_processing",
+      "control": "standard_u",
+      "core_audit": {
+        "execution_class": "archive_summary_check",
+        "n": 4,
+        "all_identical": true,
+        "records_all_flagged_identical": true,
+        "limitation": "The archived JSON contains equality flags and lengths, not both full token arrays; no model rerun was permitted."
+      },
+      "detector_gate": {
+        "scope": "not rerun in this limited T1 audit",
+        "status": "NOT_EVALUATED_HERE"
+      },
+      "overall_status": "PASS_ARCHIVED_SUMMARY_ONLY"
+    },
+    {
+      "algorithm": "ExpEdit",
+      "implementation_family": "sampler_replacement",
+      "control": "mechanism_matched_u",
+      "configuration_parity": {
+        "status": "pass",
+        "evidence": "Recorded generation manifests match all declared non-key fields."
+      },
+      "selector_parity_archived": [
+        {
+          "algorithm": "ExpEdit",
+          "setting": "top_k=12",
+          "trajectory_count": 128,
+          "steps_per_trajectory": 64,
+          "selection_steps_checked": 8192,
+          "common_random_selection_mismatches": 0,
+          "candidate_support_violations": 0,
+          "unique_independent_uniform_vectors": 8192,
+          "pass": true
+        },
+        {
+          "algorithm": "ExpEdit",
+          "setting": "full vocabulary",
+          "trajectory_count": 128,
+          "steps_per_trajectory": 64,
+          "selection_steps_checked": 8192,
+          "common_random_selection_mismatches": 0,
+          "candidate_support_violations": 0,
+          "unique_independent_uniform_vectors": 8192,
+          "pass": true
+        }
+      ],
+      "redesign_selector_parity_function_rerun": {
+        "mass_threshold": 0.9,
+        "token_matches": 4096,
+        "support_matches": 4096,
+        "pass": true
+      },
+      "marginal_input_law_function_rerun": {
+        "keys_passed": 10,
+        "keys_total": 10,
+        "source": "run_output/p6/p6_function_replay.json"
+      },
+      "reuse_removal_function_rerun": {
+        "algorithm": "ExpEdit",
+        "pseudo_length": 256,
+        "vector_width": 1024,
+        "keyed_step_t_equals_t_plus_L": 256,
+        "keyed_pairs_checked": 256,
+        "matched_step_t_equals_t_plus_L": 0,
+        "matched_pairs_checked": 256,
+        "keyed_replay_rate": 1.0,
+        "matched_replay_rate": 0.0,
+        "pass": true
+      },
+      "complete_cells": {
+        "status": "pass",
+        "evidence": "All 2,400 prospective same-run cells and all 15,840 key-by-decoder records are present."
+      },
+      "provenance": {
+        "status": "pass",
+        "evidence": "Configurations, seeds, source hashes, and output manifests are archived."
+      },
+      "detector_gate": {
+        "input": "data/table1/detector/expedit_mechanism_detection_summary.json",
+        "unit": "prompt (160 M and 160 W)",
+        "statistic": "native evidence_score=-Monte-Carlo-p detector; AUROC with M as negative",
+        "threshold": -0.009900990099009901,
+        "threshold_source": "fixed P0 detector threshold recorded by the original analysis",
+        "test_auroc": 0.95107421875,
+        "fpr": 0.03125,
+        "tpr": 0.81875,
+        "historical_gate_status": "pass",
+        "failure_condition": "Native detector unavailable/non-operational under M-negative evaluation. The original core-audit checklist did not define a numeric AUROC/FPR/TPR acceptance cutoff.",
+        "numeric_acceptance_threshold": null
+      },
+      "overall_status": "PASS_WITH_UNDEFINED_NUMERIC_CORE_DETECTOR_CUTOFF"
+    },
+    {
+      "algorithm": "PF",
+      "implementation_family": "sampler_replacement",
+      "control": "mechanism_matched_u",
+      "configuration_parity": {
+        "status": "pass",
+        "evidence": "Recorded generation manifests match all declared non-key fields."
+      },
+      "selector_parity_archived": [
+        {
+          "algorithm": "PF",
+          "setting": "temperature=0.4, top_p=0.95",
+          "trajectory_count": 128,
+          "steps_per_trajectory": 64,
+          "selection_steps_checked": 8192,
+          "markllm_parity_mismatches": 0,
+          "repeated_keyed_context_failures": 0,
+          "adjacent_matched_uniform_reuse": 0,
+          "pass": true
+        }
+      ],
+      "redesign_selector_parity_function_rerun": {
+        "entropy_threshold_nats": 1.5,
+        "gate_matches": 4096,
+        "entropy_matches": 4096,
+        "active_states": 4096,
+        "active_selector_matches": 4096,
+        "pass": true
+      },
+      "marginal_input_law_function_rerun": {
+        "keys_passed": 10,
+        "keys_total": 10,
+        "source": "run_output/p6/p6_function_replay.json"
+      },
+      "reuse_removal_function_rerun": {
+        "algorithm": "PF",
+        "contexts_checked": 10240,
+        "same_context_replay_failures": 0,
+        "changed_context_exact_equalities": 0,
+        "adjacent_matched_vector_reuse": 0,
+        "pass": true
+      },
+      "complete_cells": {
+        "status": "pass",
+        "evidence": "All 15,840 planned key-by-decoder records are present."
+      },
+      "provenance": {
+        "status": "pass",
+        "evidence": "Configurations, seeds, source hashes, and output manifests are archived."
+      },
+      "detector_gate": {
+        "input": "data/table1/detector/pf_mechanism_analysis.json",
+        "unit": "prompt (160 M and 160 W)",
+        "statistic": "native normalized PF detector score; AUROC with M as negative",
+        "threshold": 1.8256383581701505,
+        "threshold_source": "assets/pf_calibration.json",
+        "test_auroc": 0.8668359375,
+        "fpr": 0.13125,
+        "tpr": 0.7,
+        "historical_gate_status": "pass",
+        "failure_condition": "Native detector unavailable/non-operational under M-negative evaluation. The original core-audit checklist did not define a numeric AUROC/FPR/TPR acceptance cutoff.",
+        "numeric_acceptance_threshold": null
+      },
+      "overall_status": "PASS_WITH_UNDEFINED_NUMERIC_CORE_DETECTOR_CUTOFF"
+    }
+  ],
+  "pass": true
+}

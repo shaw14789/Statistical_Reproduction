@@ -1,0 +1,140 @@
+{
+  "created_utc": "2026-10-19T10:56:24.767289+00:00",
+  "status": "locked",
+  "algorithm": "ExpEdit",
+  "split": {
+    "role": "calibration only",
+    "sample_start": 0,
+    "n_samples": 40
+  },
+  "selection_rule": {
+    "primary_endpoint": "delta_j",
+    "secondary_endpoint": "nll",
+    "absolute_auroc_floor": 0.8,
+    "relative_auroc_loss_tolerance": 0.02,
+    "relative_tpr_loss_tolerance": 0.1,
+    "realized_auroc_floor": 0.97875,
+    "realized_tpr_floor": 0.9,
+    "target_fpr": 0.05
+  },
+  "baseline": {
+    "design": "baseline",
+    "detector": {
+      "auroc": 0.99875,
+      "threshold": 415.79103597005206,
+      "threshold_source": "current calibration M",
+      "fpr": 0.05,
+      "tpr": 1.0,
+      "mean_m_score": 408.9870132446289,
+      "mean_w_score": 441.66309560139973
+    }
+  },
+  "candidates": [
+    {
+      "design": "adaptive_mass_090",
+      "parameter": 0.9,
+      "m": "adaptive_m_mass090",
+      "w": "adaptive_w_mass090",
+      "eligible": true,
+      "detector": {
+        "auroc": 1.0,
+        "threshold": 419.9308268229167,
+        "threshold_source": "current calibration M",
+        "fpr": 0.05,
+        "tpr": 1.0,
+        "mean_m_score": 410.15919164021807,
+        "mean_w_score": 497.13890660603846
+      },
+      "objective": {
+        "primary_endpoint": "delta_j",
+        "primary_abs_m_minus_u": 0.010772210299594274,
+        "secondary_endpoint": "nll",
+        "secondary_abs_m_minus_u": 1.0133863266557455,
+        "tertiary_endpoint": "repeated_token_4gram_fraction",
+        "tertiary_abs_m_minus_u": 0.03269881556683587
+      }
+    },
+    {
+      "design": "adaptive_mass_095",
+      "parameter": 0.95,
+      "m": "adaptive_m_mass095",
+      "w": "adaptive_w_mass095",
+      "eligible": true,
+      "detector": {
+        "auroc": 1.0,
+        "threshold": 418.7816874186198,
+        "threshold_source": "current calibration M",
+        "fpr": 0.05,
+        "tpr": 1.0,
+        "mean_m_score": 410.6521975199381,
+        "mean_w_score": 538.5343012491861
+      },
+      "objective": {
+        "primary_endpoint": "delta_j",
+        "primary_abs_m_minus_u": 0.007495788177353359,
+        "secondary_endpoint": "nll",
+        "secondary_abs_m_minus_u": 0.6435775578022003,
+        "tertiary_endpoint": "repeated_token_4gram_fraction",
+        "tertiary_abs_m_minus_u": 0.010956006768189513
+      }
+    },
+    {
+      "design": "adaptive_mass_099",
+      "parameter": 0.99,
+      "m": "adaptive_m_mass099",
+      "w": "adaptive_w_mass099",
+      "eligible": true,
+      "detector": {
+        "auroc": 1.0,
+        "threshold": 417.2156982421875,
+        "threshold_source": "current calibration M",
+        "fpr": 0.05,
+        "tpr": 1.0,
+        "mean_m_score": 408.93606274922683,
+        "mean_w_score": 629.1374348958334
+      },
+      "objective": {
+        "primary_endpoint": "delta_j",
+        "primary_abs_m_minus_u": 0.0019271896324075301,
+        "secondary_endpoint": "nll",
+        "secondary_abs_m_minus_u": 0.22754572617510957,
+        "tertiary_endpoint": "repeated_token_4gram_fraction",
+        "tertiary_abs_m_minus_u": 0.003257191201353639
+      }
+    }
+  ],
+  "selected": {
+    "design": "adaptive_mass_090",
+    "parameter": 0.9,
+    "m": "adaptive_m_mass090",
+    "w": "adaptive_w_mass090",
+    "eligible": true,
+    "detector": {
+      "auroc": 1.0,
+      "threshold": 419.9308268229167,
+      "threshold_source": "current calibration M",
+      "fpr": 0.05,
+      "tpr": 1.0,
+      "mean_m_score": 410.15919164021807,
+      "mean_w_score": 497.13890660603846
+    },
+    "objective": {
+      "primary_endpoint": "delta_j",
+      "primary_abs_m_minus_u": 0.010772210299594274,
+      "secondary_endpoint": "nll",
+      "secondary_abs_m_minus_u": 1.0133863266557455,
+      "tertiary_endpoint": "repeated_token_4gram_fraction",
+      "tertiary_abs_m_minus_u": 0.03269881556683587
+    }
+  },
+  "source_sha256": {
+    "worker_0.jsonl": "b77931dbc13643404621761be87e58f6d56c0988eae655ee21757718f1eee35b",
+    "worker_1.jsonl": "d451a427b3afa63e1db54f1c04d879c2c93f5307953a4bbf063ee4b68361c129",
+    "shard_0.jsonl": "57ed116c3e0a8f1df30b73ef54d33c2d0eb44e4adf685c1a5d85b7688cf5b081",
+    "shard_1.jsonl": "f1ba14392652ffa8aa2349f1e856155f1b0c7e14b63cba1f0a96b2602f6656f5",
+    "worker_2.jsonl": "1077fc6f1e4d21020d0af52864222de02aa7158e94069156b0aa476b8223aa05",
+    "worker_3.jsonl": "2a1372423bd932ffe462da9c4be29c173c7462600e16ab27dc58a655d3dee2f8"
+  },
+  "external_selection_note": "Selected from calibration-only multi-endpoint Pareto analysis; the external test data were not inspected during selection.",
+  "external_test_data_used_for_selection": false
+}

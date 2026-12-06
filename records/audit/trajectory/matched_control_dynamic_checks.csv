@@ -1,0 +1,4 @@
+adjacent_matched_uniform_reuse,algorithm,candidate_support_violations,common_random_selection_mismatches,markllm_parity_mismatches,pass,repeated_keyed_context_failures,selection_steps_checked,setting,steps_per_trajectory,trajectory_count,unique_independent_uniform_vectors
+,ExpEdit,0,0,,True,,8192,top_k=12,64,128,8192
+,ExpEdit,0,0,,True,,8192,full vocabulary,64,128,8192
+0,PF,,,0,True,0,8192,"temperature=0.4, top_p=0.95",64,128,

@@ -1,0 +1,4 @@
+analysis,estimand,estimate,ci_level,ci_lower,ci_upper,bootstrap_seed,bootstrap_draws,statistical_unit,exact_pass,rounded_5dp_pass
+ExpEdit/HQA,abs(mean old M-U) - abs(mean new M-U),0.004721835241199053,97.5% Bonferroni simultaneous,0.001914234467498297,0.007501265372491124,20261019,100000,prompt,True,True
+PF/HQA,abs(mean old M-U) - abs(mean new M-U),0.3363834148583309,97.5% Bonferroni simultaneous,0.30369081412015164,0.36900274803629124,20261019,100000,prompt,True,True
+PF/C4,abs(mean old M-U) - abs(mean new M-U),0.3752326526368658,95% single-endpoint stage,0.3398724197487657,0.4105625908464813,20261020,20000,prompt,True,True

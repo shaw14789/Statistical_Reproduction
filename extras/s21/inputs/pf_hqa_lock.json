@@ -1,0 +1,162 @@
+{
+  "created_utc": "2026-10-19T10:56:24.946764+00:00",
+  "status": "locked",
+  "algorithm": "PF",
+  "split": {
+    "role": "calibration only",
+    "sample_start": 0,
+    "n_samples": 40
+  },
+  "selection_rule": {
+    "primary_endpoint": "nll",
+    "secondary_endpoint": "rouge_l_f1",
+    "absolute_auroc_floor": 0.8,
+    "relative_auroc_loss_tolerance": 0.02,
+    "relative_tpr_loss_tolerance": 0.1,
+    "realized_auroc_floor": 0.8887499999999999,
+    "realized_tpr_floor": 0.7000000000000001,
+    "target_fpr": 0.05
+  },
+  "baseline": {
+    "design": "baseline",
+    "detector": {
+      "auroc": 0.90875,
+      "threshold": 1.218402011677286,
+      "threshold_source": "current calibration M",
+      "fpr": 0.05,
+      "tpr": 0.8,
+      "mean_m_score": -0.013165228631487969,
+      "mean_w_score": 2.7394518322109302
+    }
+  },
+  "candidates": [
+    {
+      "design": "entropy_gate_050",
+      "parameter": 0.5,
+      "m": "gated_m_h050",
+      "w": "gated_w_h050",
+      "eligible": true,
+      "detector": {
+        "auroc": 0.966875,
+        "threshold": 1.4455434462800374,
+        "threshold_source": "current calibration M",
+        "fpr": 0.05,
+        "tpr": 0.9,
+        "mean_m_score": 0.05296360116787493,
+        "mean_w_score": 2.8216792325073854
+      },
+      "objective": {
+        "primary_endpoint": "nll",
+        "primary_abs_m_minus_u": 1.7693476530412835,
+        "secondary_endpoint": "rouge_l_f1",
+        "secondary_abs_m_minus_u": 0.021328730885203696,
+        "tertiary_endpoint": "delta_j",
+        "tertiary_abs_m_minus_u": 0.008034237678868444
+      }
+    },
+    {
+      "design": "entropy_gate_100",
+      "parameter": 1.0,
+      "m": "gated_m_h100",
+      "w": "gated_w_h100",
+      "eligible": true,
+      "detector": {
+        "auroc": 0.9725,
+        "threshold": 1.308071887201996,
+        "threshold_source": "current calibration M",
+        "fpr": 0.05,
+        "tpr": 0.85,
+        "mean_m_score": 0.012231552406593727,
+        "mean_w_score": 2.5620875275410264
+      },
+      "objective": {
+        "primary_endpoint": "nll",
+        "primary_abs_m_minus_u": 1.6646834279100102,
+        "secondary_endpoint": "rouge_l_f1",
+        "secondary_abs_m_minus_u": 0.020862123402252842,
+        "tertiary_endpoint": "delta_j",
+        "tertiary_abs_m_minus_u": 0.011293997886874246
+      }
+    },
+    {
+      "design": "entropy_gate_150",
+      "parameter": 1.5,
+      "m": "gated_m_h150",
+      "w": "gated_w_h150",
+      "eligible": true,
+      "detector": {
+        "auroc": 0.9881249999999999,
+        "threshold": 0.9874860915489466,
+        "threshold_source": "current calibration M",
+        "fpr": 0.05,
+        "tpr": 0.975,
+        "mean_m_score": 0.08379593634313405,
+        "mean_w_score": 2.5730232017399173
+      },
+      "objective": {
+        "primary_endpoint": "nll",
+        "primary_abs_m_minus_u": 1.5234897799789906,
+        "secondary_endpoint": "rouge_l_f1",
+        "secondary_abs_m_minus_u": 0.02166546688295165,
+        "tertiary_endpoint": "delta_j",
+        "tertiary_abs_m_minus_u": 0.015592449720165774
+      }
+    },
+    {
+      "design": "entropy_gate_200",
+      "parameter": 2.0,
+      "m": "gated_m_h200",
+      "w": "gated_w_h200",
+      "eligible": true,
+      "detector": {
+        "auroc": 0.951875,
+        "threshold": 1.2108672607253548,
+        "threshold_source": "current calibration M",
+        "fpr": 0.05,
+        "tpr": 0.825,
+        "mean_m_score": 0.1659672123983121,
+        "mean_w_score": 2.2102647070966213
+      },
+      "objective": {
+        "primary_endpoint": "nll",
+        "primary_abs_m_minus_u": 1.3494985565543174,
+        "secondary_endpoint": "rouge_l_f1",
+        "secondary_abs_m_minus_u": 0.026741677506202027,
+        "tertiary_endpoint": "delta_j",
+        "tertiary_abs_m_minus_u": 0.016129715949534
+      }
+    }
+  ],
+  "selected": {
+    "design": "entropy_gate_150",
+    "parameter": 1.5,
+    "m": "gated_m_h150",
+    "w": "gated_w_h150",
+    "eligible": true,
+    "detector": {
+      "auroc": 0.9881249999999999,
+      "threshold": 0.9874860915489466,
+      "threshold_source": "current calibration M",
+      "fpr": 0.05,
+      "tpr": 0.975,
+      "mean_m_score": 0.08379593634313405,
+      "mean_w_score": 2.5730232017399173
+    },
+    "objective": {
+      "primary_endpoint": "nll",
+      "primary_abs_m_minus_u": 1.5234897799789906,
+      "secondary_endpoint": "rouge_l_f1",
+      "secondary_abs_m_minus_u": 0.02166546688295165,
+      "tertiary_endpoint": "delta_j",
+      "tertiary_abs_m_minus_u": 0.015592449720165774
+    }
+  },
+  "source_sha256": {
+    "worker_0.jsonl": "4cb2117480961d94748ac415173127f179bbe3a68612900e6bb7621b4d0a0520",
+    "worker_1.jsonl": "6800092b800c9f8e9b271e2e4990dc05933b1cb0ffd71301381cebaf1bc9db61",
+    "shard_0.jsonl": "3acaa52c2bccfc59a5143071a1865fd3f61f5cf87e552419b202713ce863e11c",
+    "shard_1.jsonl": "0caec67cda2c076e12994741173488f7726b2ea8e712f00249080653c1aef216"
+  },
+  "external_selection_note": "Selected from calibration-only multi-endpoint Pareto analysis; the external test data were not inspected during selection.",
+  "external_test_data_used_for_selection": false
+}

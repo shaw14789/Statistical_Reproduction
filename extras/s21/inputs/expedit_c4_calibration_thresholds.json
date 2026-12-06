@@ -1,0 +1,46 @@
+{
+  "status": "locked",
+  "created_utc": "2026-11-09T15:37:35.367497+00:00",
+  "protocol_sha256": "ee1f784a52a6825d2bdb085600074c30ff1ab7e94c725fe57579b88b0dd4c549",
+  "analysis_code_sha256": "b3ab120abd29d5e7ce3866f600f0fb1fb7cc0e0570e1e506b0c8c2b39342cb45",
+  "thresholds": {
+    "old": 535.4882609049479,
+    "new": 536.6879679361979
+  },
+  "rule": "evidence=-native_min_edit_distance; classify evidence>=threshold. Lowest distinct observed M prompt-mean score with empirical FPR<=0.05; if none, nextafter(max M,+infinity). Ties remain together, never split.",
+  "calibration_results": {
+    "old": {
+      "valid_prompts_per_class": 40,
+      "threshold": 535.4882609049479,
+      "auroc": 0.8125,
+      "fpr": 0.05,
+      "tpr": 0.775,
+      "f1": 0.8493150684931506,
+      "false_positives": 2,
+      "true_positives": 31,
+      "false_negatives": 9,
+      "status": "ok",
+      "planned_prompts_per_class": 40
+    },
+    "new": {
+      "valid_prompts_per_class": 40,
+      "threshold": 536.6879679361979,
+      "auroc": 0.89375,
+      "fpr": 0.05,
+      "tpr": 0.85,
+      "f1": 0.8947368421052632,
+      "false_positives": 2,
+      "true_positives": 34,
+      "false_negatives": 6,
+      "status": "ok",
+      "planned_prompts_per_class": 40
+    }
+  },
+  "new_eligibility": {
+    "auroc_floor": 0.8,
+    "tpr_floor": 0.675,
+    "passed": true
+  },
+  "consequence": "tau remains 0.90; complete planned test after matching audit regardless of eligibility; never search another parameter",
+  "calibration_input_hashes_sha256": "63a0de872647fdae13d3e1bf3f2cd8397749c7de32d7719c84c148124f762f7d"
+}

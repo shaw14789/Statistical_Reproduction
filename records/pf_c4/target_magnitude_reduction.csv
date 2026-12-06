@@ -1,0 +1,2 @@
+algorithm,stage,design,parameter,target_endpoint,old_abs_mean,new_abs_mean,magnitude_reduction,ci90_lower,ci90_upper,ci95_lower,ci95_upper
+PF,test,entropy_gate_300,3.0,nll,0.6930799561242262,0.31784730348736046,0.3752326526368658,0.34559104654006656,0.404751291529586,0.3398724197487657,0.4105625908464813

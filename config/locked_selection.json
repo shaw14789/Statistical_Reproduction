@@ -1,0 +1,244 @@
+{
+  "created_utc": "2026-10-20T05:36:24.441781+00:00",
+  "status": "locked",
+  "algorithm": "PF",
+  "split": {
+    "role": "calibration only",
+    "sample_start": 0,
+    "n_samples": 40
+  },
+  "selection_rule": {
+    "primary_endpoint": "nll",
+    "secondary_endpoint": "rouge_l_f1",
+    "absolute_auroc_floor": 0.8,
+    "relative_auroc_loss_tolerance": 0.02,
+    "relative_tpr_loss_tolerance": 0.1,
+    "realized_auroc_floor": 0.98,
+    "realized_tpr_floor": 0.9,
+    "target_fpr": 0.05
+  },
+  "baseline": {
+    "design": "baseline",
+    "detector": {
+      "auroc": 1.0,
+      "threshold": 1.291047291209637,
+      "threshold_source": "current calibration M",
+      "fpr": 0.05,
+      "tpr": 1.0,
+      "specificity": 0.95,
+      "precision": 0.9523809523809523,
+      "f1": 0.975609756097561,
+      "balanced_accuracy": 0.975,
+      "mean_m_score": 0.22191128764257226,
+      "mean_w_score": 19.889255474732618
+    }
+  },
+  "candidates": [
+    {
+      "design": "entropy_gate_050",
+      "parameter": 0.5,
+      "m": "gated_m_h050",
+      "w": "gated_w_h050",
+      "eligible": true,
+      "detector": {
+        "auroc": 1.0,
+        "threshold": 1.1303790490801988,
+        "threshold_source": "current calibration M",
+        "fpr": 0.05,
+        "tpr": 1.0,
+        "specificity": 0.95,
+        "precision": 0.9523809523809523,
+        "f1": 0.975609756097561,
+        "balanced_accuracy": 0.975,
+        "mean_m_score": 0.10882191462926052,
+        "mean_w_score": 18.435549355888437
+      },
+      "objective": {
+        "primary_endpoint": "nll",
+        "primary_abs_m_minus_u": 0.6404855836182832,
+        "secondary_endpoint": "rouge_l_f1",
+        "secondary_abs_m_minus_u": 0.02310110972015767,
+        "tertiary_endpoint": "delta_j",
+        "tertiary_abs_m_minus_u": 0.015541440096346355
+      }
+    },
+    {
+      "design": "entropy_gate_100",
+      "parameter": 1.0,
+      "m": "gated_m_h100",
+      "w": "gated_w_h100",
+      "eligible": true,
+      "detector": {
+        "auroc": 1.0,
+        "threshold": 1.007963899505427,
+        "threshold_source": "current calibration M",
+        "fpr": 0.05,
+        "tpr": 1.0,
+        "specificity": 0.95,
+        "precision": 0.9523809523809523,
+        "f1": 0.975609756097561,
+        "balanced_accuracy": 0.975,
+        "mean_m_score": -0.09317583206045724,
+        "mean_w_score": 18.33283908959934
+      },
+      "objective": {
+        "primary_endpoint": "nll",
+        "primary_abs_m_minus_u": 0.6058049986759821,
+        "secondary_endpoint": "rouge_l_f1",
+        "secondary_abs_m_minus_u": 0.015031252436005121,
+        "tertiary_endpoint": "delta_j",
+        "tertiary_abs_m_minus_u": 0.012540877941910241
+      }
+    },
+    {
+      "design": "entropy_gate_150",
+      "parameter": 1.5,
+      "m": "gated_m_h150",
+      "w": "gated_w_h150",
+      "eligible": true,
+      "detector": {
+        "auroc": 1.0,
+        "threshold": 0.8584000211504154,
+        "threshold_source": "current calibration M",
+        "fpr": 0.05,
+        "tpr": 1.0,
+        "specificity": 0.95,
+        "precision": 0.9523809523809523,
+        "f1": 0.975609756097561,
+        "balanced_accuracy": 0.975,
+        "mean_m_score": -0.04650465169769856,
+        "mean_w_score": 17.76211604633823
+      },
+      "objective": {
+        "primary_endpoint": "nll",
+        "primary_abs_m_minus_u": 0.555232543249925,
+        "secondary_endpoint": "rouge_l_f1",
+        "secondary_abs_m_minus_u": 0.007503441956608445,
+        "tertiary_endpoint": "delta_j",
+        "tertiary_abs_m_minus_u": 0.010133657505101071
+      }
+    },
+    {
+      "design": "entropy_gate_200",
+      "parameter": 2.0,
+      "m": "gated_m_h200",
+      "w": "gated_w_h200",
+      "eligible": true,
+      "detector": {
+        "auroc": 1.0,
+        "threshold": 1.0171085463534186,
+        "threshold_source": "current calibration M",
+        "fpr": 0.05,
+        "tpr": 1.0,
+        "specificity": 0.95,
+        "precision": 0.9523809523809523,
+        "f1": 0.975609756097561,
+        "balanced_accuracy": 0.975,
+        "mean_m_score": 0.0014191979824162647,
+        "mean_w_score": 16.321042533588134
+      },
+      "objective": {
+        "primary_endpoint": "nll",
+        "primary_abs_m_minus_u": 0.5050613981982073,
+        "secondary_endpoint": "rouge_l_f1",
+        "secondary_abs_m_minus_u": 0.0193581278998195,
+        "tertiary_endpoint": "delta_j",
+        "tertiary_abs_m_minus_u": 0.014034512660986681
+      }
+    },
+    {
+      "design": "entropy_gate_250",
+      "parameter": 2.5,
+      "m": "gated_m_h250",
+      "w": "gated_w_h250",
+      "eligible": true,
+      "detector": {
+        "auroc": 1.0,
+        "threshold": 0.9202169803216166,
+        "threshold_source": "current calibration M",
+        "fpr": 0.05,
+        "tpr": 1.0,
+        "specificity": 0.95,
+        "precision": 0.9523809523809523,
+        "f1": 0.975609756097561,
+        "balanced_accuracy": 0.975,
+        "mean_m_score": -0.007625851923067381,
+        "mean_w_score": 14.33109377314609
+      },
+      "objective": {
+        "primary_endpoint": "nll",
+        "primary_abs_m_minus_u": 0.4074637539684772,
+        "secondary_endpoint": "rouge_l_f1",
+        "secondary_abs_m_minus_u": 0.009952069672605613,
+        "tertiary_endpoint": "delta_j",
+        "tertiary_abs_m_minus_u": 0.010139945938269185
+      }
+    },
+    {
+      "design": "entropy_gate_300",
+      "parameter": 3.0,
+      "m": "gated_m_h300",
+      "w": "gated_w_h300",
+      "eligible": true,
+      "detector": {
+        "auroc": 1.0,
+        "threshold": 1.258224465137891,
+        "threshold_source": "current calibration M",
+        "fpr": 0.05,
+        "tpr": 1.0,
+        "specificity": 0.95,
+        "precision": 0.9523809523809523,
+        "f1": 0.975609756097561,
+        "balanced_accuracy": 0.975,
+        "mean_m_score": -0.034600233009651205,
+        "mean_w_score": 12.372478074418243
+      },
+      "objective": {
+        "primary_endpoint": "nll",
+        "primary_abs_m_minus_u": 0.3121897697448731,
+        "secondary_endpoint": "rouge_l_f1",
+        "secondary_abs_m_minus_u": 0.0034761094282218198,
+        "tertiary_endpoint": "delta_j",
+        "tertiary_abs_m_minus_u": 0.01024733249450419
+      }
+    }
+  ],
+  "selected": {
+    "design": "entropy_gate_300",
+    "parameter": 3.0,
+    "m": "gated_m_h300",
+    "w": "gated_w_h300",
+    "eligible": true,
+    "detector": {
+      "auroc": 1.0,
+      "threshold": 1.258224465137891,
+      "threshold_source": "current calibration M",
+      "fpr": 0.05,
+      "tpr": 1.0,
+      "specificity": 0.95,
+      "precision": 0.9523809523809523,
+      "f1": 0.975609756097561,
+      "balanced_accuracy": 0.975,
+      "mean_m_score": -0.034600233009651205,
+      "mean_w_score": 12.372478074418243
+    },
+    "objective": {
+      "primary_endpoint": "nll",
+      "primary_abs_m_minus_u": 0.3121897697448731,
+      "secondary_endpoint": "rouge_l_f1",
+      "secondary_abs_m_minus_u": 0.0034761094282218198,
+      "tertiary_endpoint": "delta_j",
+      "tertiary_abs_m_minus_u": 0.01024733249450419
+    }
+  },
+  "source_sha256": {
+    "worker_0.jsonl": "f9ecbbeffa2e6ded462f554579b9640087baa521339fea63afd905bc4cb8fc56",
+    "worker_1.jsonl": "147542534fef86860ad633f25a2cc2317fab64d61273bde143e4534f930d8567",
+    "worker_2.jsonl": "13c6f7a7efa047e05158e3b9e3748027f7cbf5cc5788886b540bc035ec83f4ab",
+    "worker_3.jsonl": "7006f3f1509b7406dc0906fc331884a747a5e0d32fe7157a2d64dcc9645ac19e",
+    "shard_0.jsonl": "7e17ec2e687eb61bc155b3311eee9bec6e3571e4f03ff5587318600b583217d7",
+    "shard_1.jsonl": "cca52700cd3cf5f96e378cf23b43ef9a3654f70e404540334bda113d30d84248",
+    "shard_2.jsonl": "9cd296eca50b219bdb698ce99eff6cffe7bb65901df64e93572a397a077fa916",
+    "shard_3.jsonl": "e79f40704bd6cfff1ecd625730c65c56adb8b33712dea310308b11f96f604acb"
+  }
+}
