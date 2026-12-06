@@ -1,29 +1,34 @@
 {
   "date": "2026-12-06",
   "target_journal": "Neurocomputing",
-  "status": "LOCAL_WORKING_DRAFT_NOT_SUBMITTED",
-  "scope": "Editorial and format changes; scientific values, executable replay code and numerical inputs retained.",
+  "status": "AUTHOR_APPROVED_SUBMISSION_MATERIALS_NOT_YET_SUBMITTED",
+  "repository": "https://github.com/shaw14789/Statistical_Reproduction",
+  "verified_numerical_snapshot": "44d188b081726f90ba82d12eb20f885b8f8815bb",
+  "scope": "The code and numerical inputs match the verified public snapshot. Manuscript files are supplied separately.",
   "documents": [
     {
       "file": "Manuscript_Neurocomputing.docx",
-      "sha256": "5268eb6c23fbbaf30c2bd010deef9ce76ce840ae0c40986ac4232182a1763727",
-      "bytes": 797901
+      "sha256": "9a6e556ce9a3b588b1571707956133e938772e17154f1bb425899fe8690bc6e9",
+      "bytes": 798083
     },
     {
       "file": "Manuscript_Neurocomputing.pdf",
-      "sha256": "80ae8e097d281161d572d06091eb871fd4a179b42b938f92f1befb707113bd54",
-      "bytes": 885324
+      "sha256": "be9980fae465575924c34e219ba4fbcdb60d88be19234babed61c2074ca71938",
+      "bytes": 885903
     },
     {
       "file": "MANUSCRIPT_REVIEW_EN.md",
-      "sha256": "5163c53b59ba15ac9fba6f03d1c37bb5f59dc3a8db0a463fa638c82ed000191d",
-      "bytes": 71610
+      "sha256": "d1fa612b6f9617130ac02b844fb845d678ef5a4fb978e598bdc3e9816bfe82d0",
+      "bytes": 71703
     },
     {
       "file": "Supplementary_Material.pdf",
-      "sha256": "bdc14b36630e04be4ff09a049f3735f8bfb464a1470273c0be96ce2863d6c241",
-      "bytes": 187017
+      "sha256": "34ec6b11f8184fabf62c29a1a97e413025499ccf19501bbe76cc8419163841ec",
+      "bytes": 187307
     }
   ],
-  "access_status": "Not uploaded. Real repository access and final manuscript binding required before submission."
+  "author_confirmations": {
+    "all_authors_approved_Neurocomputing": true,
+    "funders_only_provided_financial_support": true
+  }
 }
